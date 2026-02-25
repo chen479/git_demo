@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "\\\\192.168.55.135\\edu\\tools\\HarmonyIot\\code-v3.0-LTS\\OpenHarmony\\applications\\sample\\wifi-iot\\app\\mine_demo2"
+		},
+		{
+			"path": "\\\\192.168.55.135\\edu\\tools\\HarmonyIot\\code-v3.0-LTS\\OpenHarmony\\applications\\sample\\wifi-iot\\app\\mine_demo"
+		},
+		{
+			"path": "../2025.6shengchanshixi/mine_demo2/mine_demo/mine_demo"
+		}
+	],
+	"settings": {}
+}
